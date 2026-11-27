@@ -11,12 +11,16 @@ Fast file transfer between your PC and your Android phone over Wi-Fi or the phon
 
 ## Download
 
-**[⬇ Download the latest APK](../../releases/latest)**. On the Releases page tap **WiFiTransfer-x.y.apk** under *Assets*, then open the downloaded file on your phone. Android will ask you to allow installing apps from your browser or file manager the first time.
+### [⬇ Download WiFi Transfer 2.4 (APK, 145 KB)](https://github.com/sabdulbasit787/wifi-transfer/raw/main/WiFiTransfer-2.4.apk)
+
+Open the downloaded file on your phone. The first time, Android asks you to allow installing apps from your browser or file manager.
 
 Works on Android 8 to 15. New versions install as updates over the old one.
 
 Official APKs are signed with this certificate (SHA-256), so you can check a download is genuine:
 `F5:A7:5F:0C:7E:4E:80:64:0C:7B:49:DD:4F:36:5C:A5:58:66:08:87:CF:FD:0E:DA:7E:0F:3F:82:C7:F7:E7:8C`
+
+SHA-256 of `WiFiTransfer-2.4.apk`: `40ab88ba7b8512e9b99cebdadee8ec87fd5b52e47db53d0fd13b9430fec173e0`
 
 ## How to use
 
