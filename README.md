@@ -11,7 +11,7 @@ Fast file transfer between your PC and your Android phone over Wi-Fi or the phon
 
 ## Download
 
-### [⬇ Download WiFi Transfer 2.4 (APK, 145 KB)](https://github.com/sabdulbasit787/wifi-transfer/raw/main/WiFiTransfer-2.4.apk)
+### [⬇ Download WiFi Transfer 2.5 (APK, 151 KB)](https://github.com/sabdulbasit787/wifi-transfer/raw/main/WiFiTransfer-2.5.apk)
 
 Open the downloaded file on your phone. The first time, Android asks you to allow installing apps from your browser or file manager.
 
@@ -20,7 +20,7 @@ Works on Android 8 to 15. New versions install as updates over the old one.
 Official APKs are signed with this certificate (SHA-256), so you can check a download is genuine:
 `F5:A7:5F:0C:7E:4E:80:64:0C:7B:49:DD:4F:36:5C:A5:58:66:08:87:CF:FD:0E:DA:7E:0F:3F:82:C7:F7:E7:8C`
 
-SHA-256 of `WiFiTransfer-2.4.apk`: `40ab88ba7b8512e9b99cebdadee8ec87fd5b52e47db53d0fd13b9430fec173e0`
+SHA-256 of `WiFiTransfer-2.5.apk`: `d632beb6cebfb43257a97769d8d0d25b9b049991aa1bc1549fd81fced5954303`
 
 ## How to use
 
@@ -34,7 +34,8 @@ To browse the whole phone from the PC, tap **Allow file access** in the app once
 ## Features
 
 **PC ↔ phone**
-- Drag and drop files or whole folders, paste to upload (Ctrl+V), several uploads at once, with live speed and time left. Uploads resume after Wi-Fi drops.
+- Drag and drop files or whole folders, paste to upload (Ctrl+V), several uploads at once, with live speed and time left.
+- Pause and resume any transfer. If Wi-Fi drops or the phone goes out of range, transfers wait and continue from where they stopped once the connection is back, even after closing the page.
 - Browse the phone: folders, SD card, quick links (Camera, Download, WhatsApp…), list or grid with thumbnails for photos, videos and PDFs.
 - Search the whole phone, then jump to the file's folder.
 - Download single files, a selection or whole folders (as a ZIP).

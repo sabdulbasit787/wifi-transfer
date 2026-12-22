@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5
+- **Pause and resume transfers.** Every upload from the PC has a ❚❚ / ▶ button, plus **Pause all / Resume all**. Sending to another phone has **Pause / Resume** too.
+- **Continues by itself after a disconnect.** If Wi-Fi drops, the phone goes out of range or the server stops, transfers wait and pick up from where they stopped as soon as the connection is back, instead of failing.
+- **Even after closing the page.** Unfinished uploads are remembered: add the same files again and they continue where they stopped.
+- **Downloads to the PC resume too:** use the browser's Resume button in its Downloads list after a drop.
+- **Resuming works without "All files access"** and for files received from another phone.
+- **Try again** on a phone-to-phone send continues without asking the other phone to accept again.
+
 ## 2.4
 - **Move and copy** files and folders between folders (and to/from the SD card) from the PC page: select, then **Move to…** or **More › Copy to…**, and pick the folder. Nothing is ever overwritten — clashing names get "(1)".
 - **Search the whole phone**: type a name and press Enter (or **Whole phone**) to find files and folders anywhere on the phone; click a result to jump to its folder.
