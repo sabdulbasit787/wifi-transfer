@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.6
+- **Update from inside the app.** When a new version is on the download page, the app shows an **Update available** popup with what's new: **Update** downloads it and opens Android's update screen; **Later** or **Skip this version** if you'd rather wait. Settings has **Check for updates** too.
+- The download is checked before installing: its checksum, that it really is WiFi Transfer, and that it's signed with the same key.
+
 ## 2.5
 - **Pause and resume transfers.** Every upload from the PC has a ❚❚ / ▶ button, plus **Pause all / Resume all**. Sending to another phone has **Pause / Resume** too.
 - **Continues by itself after a disconnect.** If Wi-Fi drops, the phone goes out of range or the server stops, transfers wait and pick up from where they stopped as soon as the connection is back, instead of failing.

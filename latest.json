@@ -1,0 +1,11 @@
+{
+  "versionCode": 14,
+  "versionName": "2.6",
+  "url": "https://github.com/sabdulbasit787/wifi-transfer/raw/main/WiFiTransfer-2.6.apk",
+  "sha256": "659317f36b556ce55a096f231f69e9404defa544afda2d5f5c61f6232374338e",
+  "size": 159903,
+  "notes": [
+    "Update from inside the app: you'll get a popup like this one when a new version is out",
+    "Pause and resume transfers; they continue by themselves after a disconnect"
+  ]
+}
