@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.7 (bug fixes)
+- **Safer on shared Wi-Fi:** other websites open in the PC's browser can no longer send commands to the phone, even with the PIN off, and the phone only answers when opened by its IP address.
+- **Long Urdu, Arabic, Chinese or emoji file names** no longer fail to save or rename.
+- **Gallery and Music stay correct after renaming or moving a folder.**
+- **ZIP downloads and folder copies** no longer include hidden leftovers from unfinished uploads.
+- **Dropping the same file twice** while it's still uploading no longer starts a second, competing upload.
+- The phone limits how many connections it accepts at once, so a misbehaving device on the Wi-Fi can't crash the server.
+- Very long clipboard text is cut without breaking an emoji.
+
 ## 2.6
 - **Update from inside the app.** When a new version is on the download page, the app shows an **Update available** popup with what's new: **Update** downloads it and opens Android's update screen; **Later** or **Skip this version** if you'd rather wait. Settings has **Check for updates** too.
 - The download is checked before installing: its checksum, that it really is WiFi Transfer, and that it's signed with the same key.
